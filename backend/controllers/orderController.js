@@ -538,7 +538,7 @@ export const getOrderById = async (req, res) => {
     }
 
     const order = await Order.findById(id)
-      .populate('product', 'name brand productCode brandCode productLink productPlatform')
+      .populate('product', 'name brand productCode brandCode productLink productPlatform adminLess')
       .populate('mediator', 'name nickName email phone');
 
     if (!order) {
