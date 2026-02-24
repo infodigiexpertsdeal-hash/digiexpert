@@ -160,7 +160,7 @@ const OrderModal: React.FC<{
                   <p><span className="font-medium ">Product Link:</span> <a target="_blank" className="text-blue-600" href={data.product?.productLink??"N/A"}>{data.product?.productLink??"N/A"}</a></p>
                   <p><span className="font-medium">Order Amount:</span> {data.orderAmount}</p>
                   <p><span className="font-medium">Less Price:</span> {data.product?.adminLess}</p>
-                  <p><span className="font-medium">Refund Amount:</span> {data.orderAmount - data.lessPrice}</p>
+                  <p><span className="font-medium">Refund Amount:</span> {data.orderAmount - data.adminLess}</p>
                 </div>
               </div>
             </div>
