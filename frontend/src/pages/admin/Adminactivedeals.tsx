@@ -344,7 +344,7 @@
 //                             {/* WhatsApp Button */}
 //                             <div >
 //                               <a
-//                                 href="https://api.whatsapp.com/send?phone=+919068627365&text=Deal%20with%20Hawk Agency%20here%20-%20https://Hawk Agency.com/order/123456789"
+//                                 href="https://api.whatsapp.com/send?phone=+919068627365&text=Deal%20with%20DigiExpert%20here%20-%20https://DigiExpert.com/order/123456789"
 //                                 target="_blank"
 //                                 rel="noopener noreferrer"
 //                                 className="inline-flex items-center justify-center p-1.5 bg-[#25D366] hover:bg-[#128C7E] text-white rounded-md transition-colors duration-200 group"
@@ -473,7 +473,7 @@ const ActiveDeals: React.FC<ActiveDealsProps> = () => {
 
     // 2. Build the final deal message
     // You can customize this text format however you like
-   const dealMessage = `🔥 *Hawk Agency Deal!* 🔥
+   const dealMessage = `🔥 *DigiExpert Deal!* 🔥
     *Do not change the link*
 *Product:* ${product.name}
 *Product code:* ${product.productCode}

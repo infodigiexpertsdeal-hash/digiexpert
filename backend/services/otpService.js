@@ -176,7 +176,7 @@ export const sendOrderConfirmationEmail = async (email, orderId) => {
         <hr style="margin: 20px 0;" />
 
         <p style="text-align: center; font-size: 12px; color: #999;">
-          © ${new Date().getFullYear()} Hawk Agency. All rights reserved.
+          © ${new Date().getFullYear()} DigiExpert. All rights reserved.
         </p>
       </div>
     `;
@@ -240,7 +240,7 @@ export const sendRefundConfirmationEmail = async (email, orderId) => {
         <hr style="margin: 20px 0;" />
 
         <p style="text-align: center; font-size: 12px; color: #999;">
-          © ${new Date().getFullYear()} Hawk Agency. All rights reserved.
+          © ${new Date().getFullYear()} DigiExpert. All rights reserved.
         </p>
       </div>
     `;
